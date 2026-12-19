@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пробный урок: Три закона Ньютона — Кругозор</title>
+<meta name="description" content="Три закона Ньютона">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><i></i>Кругозор</a>
+<nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html#how">Как устроено</a>
+<a href="index.html#trial" aria-current="page">Пробные уроки</a>
+<a href="map.html">Карта знаний</a>
+<a href="pricing.html">Цены</a>
+<a href="index.html#faq">Вопросы</a>
+</nav>
+<div class="hdr-actions">
+<a class="btn btn-ghost btn-sm" href="#" data-login>Войти</a>
+<a class="btn btn-sm" href="trial-history.html">Попробовать бесплатно</a>
+<button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 3h22M2 10h22M2 17h22"/></svg></button>
+</div>
+</div></header>
+<section class="lesson" style="padding-top:32px"><div class="wrap">
+<main>
+<div style="display:flex;flex-direction:column;gap:12px">
+<p class="crumbs"><a href="index.html#trial">Пробные уроки</a> / Физика</p>
+<span class="pill">ПРОБНЫЙ УРОК · ФИЗИКА</span>
+<h1 style="font-size:clamp(28px,3.6vw,44px)">Три закона Ньютона</h1>
+</div>
+<video controls preload="metadata" playsinline poster="physics_poster.jpg" src="physics.mp4">Ваш браузер не поддерживает видео.</video>
+<div class="box"><b class="t">Коротко об уроке</b><ol class="tl"><li><i>I закон</i><span>Инерция: если силы уравновешены, тело движется с постоянной скоростью или покоится.</span></li><li><i>II закон</i><span>Чем больше масса, тем меньше ускорение при той же силе — пустая тележка разгоняется быстрее.</span></li><li><i>III закон</i><span>Силы всегда парные: стопа толкает землю, земля — стопу. Поэтому мы можем сделать шаг.</span></li><li><i>1687</i><span>Ньютон публикует «Математические начала натуральной философии».</span></li></ol></div>
+<section class="hw" id="hw" aria-label="Домашнее задание" style="padding:clamp(22px,4vw,36px)"></section>
+</main>
+<aside>
+<div class="box"><b class="t">Пробные уроки</b><ol class="steps"><li><a href="trial-history.html">1. История: декабристы</a></li><li class="cur"><span class="in">2. Физика: три закона Ньютона</span></li></ol>
+<span style="font-size:14px;color:var(--muted)">После каждого урока короткая домашка: 3 вопроса, ответ сразу с пояснением.</span></div>
+<div class="side-y"><b>Естественные науки в курсе</b><span style="font-size:15px;color:#4A2F3B">Физика и биология без формул на доске: законы природы на примерах из обычного дня.</span><a href="map.html" style="font-weight:600">Посмотреть на карте →</a></div>
+<div class="side-d"><b>Понравилось?</b><span>Откройте весь курс: история, литература и естественные науки.</span><a class="btn btn-sm" style="align-self:flex-start" href="pricing.html">Тарифы и доступ</a></div>
+</aside></div></section>
+<footer><div class="wrap">
+<div class="foot">
+<div class="col"><a class="logo" href="index.html" style="color:#F4F2ED"><i></i>Кругозор</a><span style="max-width:280px">Короткие уроки по основам наук и культуры для взрослых.</span></div>
+<div class="col"><b>Курс</b><a href="index.html#trial">Пробные уроки</a><a href="map.html">Карта знаний</a><a href="pricing.html">Цены</a></div>
+<div class="col"><b>Помощь</b><a href="index.html#faq">Вопросы и ответы</a><a href="index.html#contact">Связаться с нами</a></div>
+</div>
+<div class="copy"><span>© 2026 Кругозор. Учебный проект</span><span>Все уроки и материалы подготовлены командой проекта</span></div>
+</div></footer>
+<dialog id="login"><button class="x" type="button" aria-label="Закрыть">×</button>
+<form><h3>Вход</h3>
+<label for="le" style="font-weight:600;font-size:15px">Электронная почта</label>
+<input id="le" type="email" placeholder="you@example.com" required style="font:inherit;font-size:17px;padding:14px 16px;border-radius:14px;border:1px solid #351E28;background:#fff">
+<label for="lp" style="font-weight:600;font-size:15px">Пароль</label>
+<input id="lp" type="password" required style="font:inherit;font-size:17px;padding:14px 16px;border-radius:14px;border:1px solid #351E28;background:#fff">
+<button class="btn btn-dark" type="submit">Войти</button><p class="msg" style="font-size:14px;color:#6A5560;min-height:20px"></p></form></dialog>
+<script>window.QUIZ={"label": "ФИЗИКА · ЗАКОНЫ НЬЮТОНА", "retry": "Стоит пересмотреть видео и пройти ещё раз.", "next": {"href": "pricing.html", "label": "Открыть весь курс →"}, "questions": [{"text": "Почему при торможении автобуса пассажир наклоняется вперёд?", "options": ["Из-за силы тяжести", "По инерции", "Из-за трения"], "right": 1, "explain": "Автобус замедляется, а тело пассажира стремится сохранить прежнюю скорость. Это первый закон Ньютона — закон инерции."}, {"text": "Пустую тележку и тележку с грузом толкают с одинаковой силой. Какая разгонится быстрее?", "options": ["С грузом", "Одинаково", "Пустая"], "right": 2, "explain": "Второй закон: при равной силе ускорение тем меньше, чем больше масса. Пустая тележка легче — она и разгоняется быстрее."}, {"text": "Почему лодка отходит назад, когда человек прыгает с неё на берег?", "options": ["Силы действуют парами: человек толкает лодку назад", "Лодку относит течением", "Лодка легче воды"], "right": 0, "explain": "Третий закон Ньютона: отталкиваясь, человек давит на лодку, а лодка с такой же силой толкает его вперёд. Вот она и уходит назад."}]};</script>
+<script src="app.js"></script>
+</body></html>
